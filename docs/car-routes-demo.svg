@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="400" viewBox="0 0 800 400">
+  <rect width="800" height="400" fill="#f7f9fc"/>
+  <rect x="40" y="40" width="720" height="320" rx="20" fill="#ffffff" stroke="#d8e1ee" stroke-width="2"/>
+  <text x="400" y="110" text-anchor="middle" font-family="Arial, sans-serif" font-size="28" font-weight="700" fill="#1f2937">Flatiron Cars Routes</text>
+  <text x="400" y="160" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" fill="#4b5563">GET / → Welcome to Flatiron Cars</text>
+  <text x="400" y="210" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" fill="#4b5563">GET /Crossroads → Flatiron Crossroads is in our fleet!</text>
+  <text x="400" y="260" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" fill="#4b5563">GET /realCar → No models called realCar exists in our catalog</text>
+  <rect x="260" y="290" width="280" height="40" rx="10" fill="#2563eb"/>
+  <text x="400" y="318" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="600" fill="#ffffff">Flask app successfully running</text>
+</svg>
